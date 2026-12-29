@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact and Resume | Muhammad Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+    <header></header>
+    <main>
+        <section>
+            <h1>My <span class="grad">resume</span></h1>
+            <p>B.Sc. Computer Science student with internships in AI and machine learning, full-stack web development
+                and Android development.</p>
+            <p class="btns"><a class="btn" href="resume.pdf" download>Download resume (PDF)</a><a class="btn alt"
+                    href="https://github.com/themuhammadahmed-rgb" target="_blank"
+                    title="GitHub profile (opens in a new tab)">GitHub profile</a></p>
+        </section>
+        <section>
+            <h1>Get in <span class="grad">touch</span></h1>
+            <p>Email: <a href="mailto:muhammad.ahmed250506@gmail.com">muhammad.ahmed250506@gmail.com</a></p>
+            <p><small>The details you enter are used only to reply to your message.</small></p>
+            <form id="contact-form" novalidate>
+                <div class="field"><label for="name">Name</label><input id="name" name="name" type="text"
+                        autocomplete="name">
+                    <div class="err"></div>
+                </div>
+                <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email"
+                        autocomplete="email">
+                    <div class="err"></div>
+                </div>
+                <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text">
+                    <div class="err"></div>
+                </div>
+                <div class="field"><label for="message">Message</label><textarea id="message" name="message"
+                        rows="6"></textarea>
+                    <div class="err"></div>
+                </div>
+                <button class="btn" type="submit">Send message</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Muhammad Ahmed. Built for the Web Technologies project. <span id="clock-wrap">Your local time:
+                <span id="clock"></span></span></p>
+        <p><a href="https://github.com/themuhammadahmed-rgb" target="_blank"
+                title="GitHub profile (opens in a new tab)">GitHub</a> | <a href="resume.pdf" download>Resume (PDF)</a>
+        </p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

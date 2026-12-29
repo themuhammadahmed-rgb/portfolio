@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Learning Journal | Muhammad Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+    <header>
+        <h1 class="brand">Muhammad Ahmed</h1>
+        <nav><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="about.html">About</a> &nbsp;|&nbsp; <a
+                href="skills.html">Skills &amp; Education</a> &nbsp;|&nbsp; <a href="projects.html">Projects</a>
+            &nbsp;|&nbsp; <a href="roadmap.html">Roadmap</a> &nbsp;|&nbsp; <a href="journal.html"
+                class="current">Journal</a> &nbsp;|&nbsp; <a href="contact.html">Contact &amp; Resume</a></nav>
+    </header>
+    <main>
+        <section>
+            <h1>Learning journal</h1>
+            <p>Short notes on things I learned, got stuck on and worked out.</p>
+
+            <article class="card">
+                <h2>Windows vs. Linux build differences</h2>
+                <dl>
+                    <dt>Date</dt>
+                    <dd>August 2026</dd>
+                    <dt>Topic</dt>
+                    <dd>Deployment. Resolving cross-environment issues while deploying HireBase to Vercel.</dd>
+                    <dt>What I learned</dt>
+                    <dd>An app can work on my Windows computer and still fail on Linux, which hosting platforms commonly
+                        use. Windows treats file names that differ only in capital letters as the same file, but Linux
+                        does not.</dd>
+                    <dt>Challenge</dt>
+                    <dd>HireBase worked on Windows but broke when it was deployed on Linux, because of a file-name
+                        casing bug.</dd>
+                    <dt>How I resolved it</dt>
+                    <dd>I traced the failure to the file-name casing and corrected it so the names matched everywhere
+                        they were used, and the deployment built successfully.</dd>
+                    <dt>What I would improve</dt>
+                    <dd>I would test a Linux build earlier in the project instead of waiting until deployment, so that I
+                        always test in the environment I ship to.</dd>
+                    <dt>Related</dt>
+                    <dd><a href="case-hirebase.html">HireBase case study</a></dd>
+                </dl>
+            </article>
+
+            <article class="card">
+                <h2>Overfitting and underfitting</h2>
+                <dl>
+                    <dt>Date</dt>
+                    <dd>October to December 2026</dd>
+                    <dt>Topic</dt>
+                    <dd>Machine learning. Studying model selection and loss functions during the Big Brains internship.
+                    </dd>
+                    <dt>What I learned</dt>
+                    <dd>An overfitted model learns the training data too closely and performs worse on new data. An
+                        underfitted model is too simple to capture the pattern at all. Model selection is partly about
+                        finding the balance between the two.</dd>
+                    <dt>How I applied it</dt>
+                    <dd>I applied the ideas by implementing and analysing linear regression and logistic regression
+                        during the internship.</dd>
+                    <dt>What I would improve</dt>
+                    <dd>I am now learning model validation, including accuracy and the confusion matrix, so I can
+                        measure whether a model is overfitting or underfitting instead of judging it by eye.</dd>
+                    <dt>Related</dt>
+                    <dd><a href="roadmap.html">Career roadmap</a></dd>
+                </dl>
+            </article>
+
+            <article class="card">
+                <h2>MVVM and Room in TaskFlow</h2>
+                <dl>
+                    <dt>Date</dt>
+                    <dd>April to June 2026</dd>
+                    <dt>Topic</dt>
+                    <dd>Android. Structuring TaskFlow with MVVM, the Repository Pattern and Room.</dd>
+                    <dt>What I learned</dt>
+                    <dd>How to separate an app into layers. The user interface observes state from a ViewModel, the
+                        repository is the single source of truth for data, and Room stores the tasks locally on the
+                        device.</dd>
+                    <dt>Related</dt>
+                    <dd><a href="case-taskflow.html">TaskFlow case study</a></dd>
+                </dl>
+            </article>
+
+            <article class="card">
+                <h2>Building this portfolio with only HTML and CSS</h2>
+                <dl>
+                    <dt>Date</dt>
+                    <dd>December 2026</dd>
+                    <dt>Topic</dt>
+                    <dd>Web development. Building this portfolio using only the HTML and CSS taught in my course slides.
+                    </dd>
+                    <dt>What I learned</dt>
+                    <dd>HTML and CSS alone can structure and style a full multi-page site, using semantic tags, tables,
+                        lists, forms, link states and the box model.</dd>
+                    <dt>Challenge</dt>
+                    <dd>The project brief asks for features that are usually built with JavaScript: a project filter,
+                        form validation and a contact form that sends email. My slides do not cover JavaScript or layout
+                        tools such as flexbox and grid.</dd>
+                    <dt>How I resolved it</dt>
+                    <dd>I built the project filter as separate category pages connected by plain links, including a page
+                        with a clear message when a category is empty. I used a single stacked column with percentage
+                        widths for the layout. For the contact form, I first made an honest demonstration form that says
+                        nothing is sent, and I plan to connect an external form service to deliver real email once my
+                        teacher approves it.</dd>
+                    <dt>What I would improve</dt>
+                    <dd>I would add JavaScript later for real form validation and filtering, and add layouts that adapt
+                        to phone screens.</dd>
+                    <dt>Related</dt>
+                    <dd><a href="projects.html">Project gallery with category filter pages</a> and <a
+                            href="contact.html">Contact page</a></dd>
+                </dl>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Muhammad Ahmed. Built with HTML and CSS for the Web Technologies project.</p>
+        <p><a href="https://github.com/themuhammadahmed-rgb" target="_blank"
+                title="GitHub profile (opens in a new tab)">GitHub</a> | <a href="resume.pdf" download>Resume (PDF)</a>
+            | <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+
+</html>

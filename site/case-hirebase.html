@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HireBase - Candidate Pipeline Platform | Muhammad Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+    <header>
+        <h1 class="brand">Muhammad Ahmed</h1>
+        <nav><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="about.html">About</a> &nbsp;|&nbsp; <a
+                href="skills.html">Skills &amp; Education</a> &nbsp;|&nbsp; <a href="projects.html"
+                class="current">Projects</a> &nbsp;|&nbsp; <a href="roadmap.html">Roadmap</a> &nbsp;|&nbsp; <a
+                href="journal.html">Journal</a> &nbsp;|&nbsp; <a href="contact.html">Contact &amp; Resume</a></nav>
+    </header>
+    <main>
+        <article>
+            <p><a href="projects.html">Back to projects</a></p>
+            <h1>HireBase - Candidate Pipeline Platform</h1>
+            <h2>Project overview</h2>
+            <p>HireBase is a full-stack candidate pipeline and recruitment SaaS platform. It began as a clean marketing
+                landing page for a fictional B2B recruitment platform and grew into a full-stack application. I built it
+                during my Web Development internship at Neurofive Solutions, one roadmap task at a time.</p>
+            <h2>Problem statement</h2>
+            <p>The internship roadmap asked for a recruitment platform built in stages, from a responsive landing page
+                up to a deployed full-stack application. Each stage added a new engineering skill: component
+                architecture, live API data, backend CRUD, authentication, forms, state management, analytics, testing
+                and deployment.</p>
+            <h2>Intended users and use case</h2>
+            <p>Recruiters and hiring teams who need to manage a pipeline of candidates: add candidates, search and
+                filter them, attach documents and see analytics.</p>
+            <h2>Objectives and scope</h2>
+            <p>The project covers nine roadmap stages, in order:</p>
+            <ol>
+                <li>Responsive interface and component architecture</li>
+                <li>Live data fetching and public API integration</li>
+                <li>Full-stack CRUD API and database integration</li>
+                <li>Authentication, authorization and protected routes</li>
+                <li>Multi-field forms and robust validation</li>
+                <li>Global state management and file uploads</li>
+                <li>Interactive analytics dashboard</li>
+                <li>Automated unit and integration testing</li>
+                <li>Production deployment and performance optimization</li>
+            </ol>
+            <h2>Technologies and tools</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Area</th>
+                        <th>Technology</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Frontend</th>
+                        <td>React, Vite, Tailwind CSS, Lucide React icons</td>
+                    </tr>
+                    <tr>
+                        <th>Backend</th>
+                        <td>Node.js and Express</td>
+                    </tr>
+                    <tr>
+                        <th>Authentication</th>
+                        <td>bcrypt password hashing and JWT</td>
+                    </tr>
+                    <tr>
+                        <th>Live data</th>
+                        <td>Remotive public jobs API</td>
+                    </tr>
+                    <tr>
+                        <th>Charts</th>
+                        <td>recharts</td>
+                    </tr>
+                    <tr>
+                        <th>Testing</th>
+                        <td>Jest and React Testing Library</td>
+                    </tr>
+                    <tr>
+                        <th>Deployment</th>
+                        <td>Vercel</td>
+                    </tr>
+                    <tr>
+                        <th>Performance checks</th>
+                        <td>Lighthouse and PageSpeed</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Design and implementation approach</h2>
+            <p>The frontend is built from modular React components with a clear visual hierarchy. Global data lives in a
+                React Context so components no longer pass props down through many levels. The backend is a Node and
+                Express REST API connected to the React frontend, with JWT-based sessions and protected routes. Forms
+                are validated twice: on the client for instant feedback and on the server for safety.</p>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>File</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Navbar.jsx</th>
+                        <td>Responsive navigation with a mobile menu</td>
+                    </tr>
+                    <tr>
+                        <th>Hero.jsx</th>
+                        <td>Headline, value proposition and call-to-action buttons</td>
+                    </tr>
+                    <tr>
+                        <th>Features.jsx</th>
+                        <td>Responsive feature grid</td>
+                    </tr>
+                    <tr>
+                        <th>Footer.jsx</th>
+                        <td>Navigation links and branding</td>
+                    </tr>
+                    <tr>
+                        <th>Auth.jsx</th>
+                        <td>Login and signup views with JWT handling</td>
+                    </tr>
+                    <tr>
+                        <th>CandidateManager.jsx</th>
+                        <td>Pipeline CRUD interface with search and filters</td>
+                    </tr>
+                    <tr>
+                        <th>AddCandidateForm.jsx</th>
+                        <td>Multi-field form with field validation</td>
+                    </tr>
+                    <tr>
+                        <th>FileUpload.jsx</th>
+                        <td>Document upload with preview</td>
+                    </tr>
+                    <tr>
+                        <th>DashBoard.jsx</th>
+                        <td>Interactive analytics dashboard with charts</td>
+                    </tr>
+                    <tr>
+                        <th>AppContext.jsx</th>
+                        <td>Global state management</td>
+                    </tr>
+                    <tr>
+                        <th>server.js</th>
+                        <td>Node and Express API routes and server handling</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Important features and outputs</h2>
+            <h3>Interface</h3>
+            <ul>
+                <li>Reusable Navbar, Hero, Features and Footer components</li>
+                <li>Mobile navigation menu, checked on mobile, tablet and desktop widths</li>
+            </ul>
+            <h3>Data and CRUD</h3>
+            <ul>
+                <li>Live data with loading spinners, empty states and error handling</li>
+                <li>Real-time search and filter controls</li>
+                <li>Create, read, update and delete candidates with immediate feedback</li>
+            </ul>
+            <h3>Authentication and forms</h3>
+            <ul>
+                <li>Signup and login with password hashing and JWT</li>
+                <li>Protected pages that redirect visitors who are not logged in</li>
+                <li>A candidate form with 6 or more fields: text inputs, dropdowns, date pickers and file attachments
+                </li>
+                <li>Client-side and server-side validation with success and error notifications</li>
+            </ul>
+            <h3>Files and analytics</h3>
+            <ul>
+                <li>File upload picker with drag and drop, type and size validation and instant previews</li>
+                <li>Dashboard with stat cards, category distributions and stage counts that update with the filters</li>
+            </ul>
+            <h2>Screenshots and diagrams</h2>
+            <figure>
+                <img src="img/landing.png" alt="HireBase landing page screenshot" width="500">
+                <figcaption>HireBase landing page</figcaption>
+            </figure>
+            <figure>
+                <img src="img/analytics.png" alt="HireBase analytics dashboard screenshot" width="500">
+                <figcaption>HireBase analytics dashboard</figcaption>
+            </figure>
+            <h2>Challenges and solutions</h2>
+            <ul>
+                <li><strong>Windows vs. Linux build difference.</strong> A file-name casing bug worked on Windows but
+                    broke the Linux deployment on Vercel. I fixed the cross-environment issue and learned to test in the
+                    environment I ship to.</li>
+                <li><strong>Unpredictable live data.</strong> Data from a public API can be slow, empty or fail. I added
+                    loading spinners, empty states and error handling so the screen never goes blank.</li>
+            </ul>
+            <h2>Testing and evaluation</h2>
+            <ul>
+                <li>5 or more frontend unit tests with React Testing Library (App.test.jsx), covering component renders,
+                    button actions and form flows</li>
+                <li>5 or more backend endpoint tests with Jest (server.test.js), checking HTTP status codes and API
+                    responses</li>
+                <li>A Lighthouse and PageSpeed audit, with images and assets optimized to fix the issues it flagged</li>
+                <li>SEO basics: dynamic page titles, meta descriptions and alt text on images</li>
+            </ul>
+            <h2>Results and known limitations</h2>
+            <p>The application is deployed live on Vercel. A known limitation is that the backend keeps data in an
+                in-memory store, so data is not kept when the server restarts.</p>
+            <h2>Lessons learned</h2>
+            <p>Always test in the environment you ship to. Moving shared data into a Context made the code simpler than
+                passing props through many components.</p>
+            <h2>Source code and links</h2>
+            <ul>
+                <li><a href="https://github.com/themuhammadahmed-rgb/HireBase" target="_blank"
+                        title="HireBase repository (opens in a new tab)">HireBase on GitHub</a></li>
+            </ul>
+            <p>To run it locally:</p>
+            <ol>
+                <li>Clone the repository: git clone https://github.com/themuhammadahmed-rgb/hirebase.git</li>
+                <li>Move into the folder: cd hirebase</li>
+            </ol>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 Muhammad Ahmed. Built with HTML and CSS for the Web Technologies project.</p>
+        <p><a href="https://github.com/themuhammadahmed-rgb" target="_blank"
+                title="GitHub profile (opens in a new tab)">GitHub</a> | <a href="resume.pdf" download>Resume (PDF)</a>
+            | <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+
+</html>

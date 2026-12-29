@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TaskFlow - Personal Task Manager | Muhammad Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+    <header>
+        <h1 class="brand">Muhammad Ahmed</h1>
+        <nav><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="about.html">About</a> &nbsp;|&nbsp; <a
+                href="skills.html">Skills &amp; Education</a> &nbsp;|&nbsp; <a href="projects.html"
+                class="current">Projects</a> &nbsp;|&nbsp; <a href="roadmap.html">Roadmap</a> &nbsp;|&nbsp; <a
+                href="journal.html">Journal</a> &nbsp;|&nbsp; <a href="contact.html">Contact &amp; Resume</a></nav>
+    </header>
+    <main>
+        <article>
+            <p><a href="projects.html">Back to projects</a></p>
+            <h1>TaskFlow - Personal Task Manager</h1>
+            <h2>Project overview</h2>
+            <p>TaskFlow is a modern Android task management application built with Kotlin and Jetpack Compose (Material
+                3). I developed it as an internship project at Largify Solutions. The project deadline was 22 June 2026.
+            </p>
+            <h2>Problem statement</h2>
+            <p>The internship brief asked for a personal task manager for Android that people can use to create,
+                organise and track their tasks.</p>
+            <h2>Intended users and use case</h2>
+            <p>Individuals who want to manage personal, work and study tasks on their phone. Tasks can be labelled Work,
+                Personal or Study, given a priority and a due date, and searched or filtered.</p>
+            <h2>Objectives and scope</h2>
+            <ul>
+                <li>Source code on GitHub with a meaningful commit history</li>
+                <li>A debug APK that runs on Android API 26 and above</li>
+                <li>A Room database schema screenshot</li>
+                <li>An MVVM architecture diagram</li>
+                <li>A demo video (2 to 5 minutes) covering all Must Have features</li>
+                <li>A self-review checklist</li>
+            </ul>
+            <h2>Technologies and tools</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Area</th>
+                        <th>Technology</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Language</th>
+                        <td>Kotlin 1.9+</td>
+                    </tr>
+                    <tr>
+                        <th>User interface</th>
+                        <td>Jetpack Compose and Material 3</td>
+                    </tr>
+                    <tr>
+                        <th>Architecture</th>
+                        <td>MVVM and the Repository Pattern</td>
+                    </tr>
+                    <tr>
+                        <th>Database</th>
+                        <td>Room (SQLite)</td>
+                    </tr>
+                    <tr>
+                        <th>Asynchronous work</th>
+                        <td>Kotlin Coroutines and Flow</td>
+                    </tr>
+                    <tr>
+                        <th>State management</th>
+                        <td>StateFlow</td>
+                    </tr>
+                    <tr>
+                        <th>Navigation</th>
+                        <td>Navigation Compose</td>
+                    </tr>
+                    <tr>
+                        <th>Version control</th>
+                        <td>Git and GitHub</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>To run it you need Android Studio Hedgehog (2023.1.1) or later and an Android device or emulator running
+                API 26 or above.</p>
+            <h2>Design and implementation approach</h2>
+            <p>The app follows a clean MVVM architecture with strict separation of concerns. Each layer only talks to
+                the layer directly below it.</p>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Technology</th>
+                        <th>Responsibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>UI layer</th>
+                        <td>Jetpack Compose (composables)</td>
+                        <td>Observes StateFlow from the ViewModel</td>
+                    </tr>
+                    <tr>
+                        <th>ViewModel layer</th>
+                        <td>ViewModel with StateFlow of UiState</td>
+                        <td>Exposes UI state and handles all business logic</td>
+                    </tr>
+                    <tr>
+                        <th>Repository layer</th>
+                        <td>Repository Pattern</td>
+                        <td>Single source of truth that abstracts all data operations</td>
+                    </tr>
+                    <tr>
+                        <th>Data layer</th>
+                        <td>Room database, DAO and Entity classes</td>
+                        <td>Stores tasks locally on the device</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Important features and outputs</h2>
+            <ul>
+                <li>Create, edit and delete tasks</li>
+                <li>Mark tasks complete with a strikethrough style</li>
+                <li>Swipe to delete with a 5 second undo snackbar</li>
+                <li>High, Medium and Low priority with colour coding</li>
+                <li>Due date picker (Material 3)</li>
+                <li>Overdue task indicator</li>
+                <li>Real-time search by title and description</li>
+                <li>Filter tasks by All, Active or Completed</li>
+                <li>Empty state screen when no tasks exist</li>
+                <li>Task detail screen</li>
+            </ul>
+            <h2>Database schema</h2>
+            <p>Each task is stored locally using Room with these fields.</p>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Field</th>
+                        <th>Type</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>id</th>
+                        <td>Int</td>
+                        <td>Auto-generated primary key</td>
+                    </tr>
+                    <tr>
+                        <th>title</th>
+                        <td>String</td>
+                        <td>Required, maximum 80 characters</td>
+                    </tr>
+                    <tr>
+                        <th>description</th>
+                        <td>String</td>
+                        <td>Optional, maximum 500 characters</td>
+                    </tr>
+                    <tr>
+                        <th>priority</th>
+                        <td>Int</td>
+                        <td>0 = Low, 1 = Medium, 2 = High</td>
+                    </tr>
+                    <tr>
+                        <th>dueDate</th>
+                        <td>Long</td>
+                        <td>Optional, stored as epoch milliseconds</td>
+                    </tr>
+                    <tr>
+                        <th>isCompleted</th>
+                        <td>Boolean</td>
+                        <td>Task completion status, defaults to false</td>
+                    </tr>
+                    <tr>
+                        <th>category</th>
+                        <td>String</td>
+                        <td>Optional label: Work, Personal or Study</td>
+                    </tr>
+                    <tr>
+                        <th>createdAt</th>
+                        <td>Long</td>
+                        <td>Creation timestamp, set automatically</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Screenshots and diagrams</h2>
+            <figure>
+                <img src="img/mvvm.png" alt="TaskFlow MVVM architecture diagram" width="500">
+                <figcaption>MVVM architecture diagram</figcaption>
+            </figure>
+            <figure>
+                <img src="img/database.png" alt="TaskFlow Room database schema screenshot" width="500">
+                <figcaption>Room database schema</figcaption>
+            </figure>
+            <h2>Results</h2>
+            <p>The project README lists every deliverable as completed: source code on GitHub with commit history, a
+                debug APK for API 26 and above, the Room schema screenshot, the MVVM architecture diagram, the demo
+                video and the self-review checklist.</p>
+            <h2>Source code and links</h2>
+            <ul>
+                <li><a href="https://github.com/themuhammadahmed-rgb/TaskFlow" target="_blank"
+                        title="TaskFlow repository (opens in a new tab)">TaskFlow on GitHub</a></li>
+                <li><a href="https://github.com/themuhammadahmed-rgb/TaskFlow/blob/main/LICENSE" target="_blank"
+                        title="MIT License (opens in a new tab)">MIT License</a></li>
+            </ul>
+            <p>To run it locally:</p>
+            <ol>
+                <li>Clone the repository: git clone https://github.com/themuhammadahmed-rgb/TaskFlow.git</li>
+                <li>Open the project in Android Studio and let Gradle sync finish</li>
+                <li>Run the app on a device or emulator</li>
+            </ol>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 Muhammad Ahmed. Built with HTML and CSS for the Web Technologies project.</p>
+        <p><a href="https://github.com/themuhammadahmed-rgb" target="_blank"
+                title="GitHub profile (opens in a new tab)">GitHub</a> | <a href="resume.pdf" download>Resume (PDF)</a>
+            | <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+
+</html>
